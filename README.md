@@ -2,7 +2,7 @@
 - 👀 I’m interested in Computer Science and Software Engineering! I am particularily interested in VR technologies and machine learning.
 - 🌱 Got my Bachelor's in Software Engineering at San Jose State University
 - 💞️ I’m looking to collaborate on anything!
-- 📫 How to reach me: Email: jvozyy@gmail.com
+- 📫 How to reach me: Email: j v o z y y@ g m a i l . c o m
 
 <!---
 Jxxx-Vx/Jxxx-Vx is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
